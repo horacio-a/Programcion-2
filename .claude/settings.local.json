@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv init *)",
+      "Bash(mkdir -p tp1 tp2 tp3)",
+      "Bash(mv sextuplo.py tp3/)",
+      "PowerShell(uv --version)",
+      "PowerShell(Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force; irm https://astral.sh/uv/install.ps1 | iex)",
+      "PowerShell($env:Path = \"C:\\\\Users\\\\horacio\\\\.local\\\\bin;$env:Path\"; uv init --bare; New-Item -ItemType Directory -Force -Path tp1,tp2,tp3 | Out-Null; Move-Item -Force sextuplo.py tp3\\\\; uv venv; Get-ChildItem)",
+      "PowerShell(uv run tp3\\\\aliasing.py)",
+      "PowerShell($env:Path = \"C:\\\\Users\\\\horacio\\\\.local\\\\bin;$env:Path\"; uv run tp3\\\\aliasing.py)",
+      "PowerShell($env:Path = \"C:\\\\Users\\\\horacio\\\\.local\\\\bin;$env:Path\"; uv run tp3\\\\tipado.py)"
+    ]
+  }
+}
